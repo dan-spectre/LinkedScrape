@@ -55,6 +55,6 @@ The core Gmail parsing, PII scrubbing, and Notion Simple Table sync engine is st
 
 ## License
 
-Licensed under the GNU Affero General Public License v3.0 (AGPLv3) — see [LICENSE](./LICENSE.txt).
+Licensed under the GNU Affero General Public License v3.0 (AGPLv3) — see [LICENSE](./LICENSE).
 
 You are free to use, study, modify, and share this tool for free. Any modified versions or hosted/networked services built from this code must remain open-source under AGPLv3.
