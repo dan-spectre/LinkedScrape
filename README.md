@@ -8,7 +8,7 @@ Built for **AI-driven job search workflows** (ChatGPT, Claude, or any assistant 
 
 * **Skip messy on-the-fly scraping & wasted tokens:** Direct Gmail-to-AI plugins often lack structured table management on free tiers and waste tokens parsing noisy email layouts. Pre-formatting jobs into a 5-column Notion Simple Table lets you scan roles at a glance while letting AI assistants jump straight into analysis and outreach drafting.
 
-* **Privacy-first scrubbing before Notion:** LinkedIn email footers, email addresses, and custom `CONFIG.PII_TO_SCRUB` strings are stripped inside Google Apps Script *before* anything is sent to Notion. Even if a Notion page link is accidentally exposed, it only reveals a curated list of job postings. *(Always keep your Notion API integration token strictly private.)*
+* **Privacy-first scrubbing before Notion:** LinkedIn email footers, email addresses, and any personally identifiable informations are stripped inside Google Apps Script *before* anything is sent to Notion. Even if a Notion page link is accidentally exposed, it only reveals a curated list of job postings. *(Always keep your Notion API integration token strictly private.)*
 
 * **Zero-cost, lightweight text pipeline:** Runs on Google Apps Script and a free Notion account with no paid scraping credits, external servers, or heavy dependencies.
 * **Assistant-agnostic hub with future note-app flexibility:** Keeping your job feed in Notion avoids lock-in to a single AI assistant today, while the self-contained Google Apps Script parser leaves room to expand toward other note tools (such as **Obsidian** or **Trilium Notes**) later.
@@ -55,6 +55,6 @@ The core Gmail parsing, PII scrubbing, and Notion Simple Table sync engine is st
 
 ## License
 
-Licensed under the GNU Affero General Public License v3.0 (AGPLv3) — see [LICENSE](./LICENSE.txt).
+Licensed under the GNU Affero General Public License v3.0 (AGPLv3) — see [LICENSE](./LICENSE).
 
 You are free to use, study, modify, and share this tool for free. Any modified versions or hosted/networked services built from this code must remain open-source under AGPLv3.
